@@ -1,0 +1,26 @@
+train: D:/houseware/dataset/train
+val: D:/houseware/dataset/valid
+
+nc: 20  # number of classes
+
+names:
+  - Air-conditioner
+  - bottle
+  - bowl
+  - clock
+  - cup
+  - fork
+  - fridge
+  - hairdryer
+  - kettle
+  - key
+  - knife
+  - microwave
+  - oven
+  - pen
+  - phone
+  - remote-control
+  - rice-cooker
+  - scissor
+  - spoon
+  - teapot
